@@ -29,8 +29,8 @@
 - [ ] 2.6 - Algorithmes sur les graphes
 
 ## Bases de données
-- [ ] 3.1 - SGBD - Modèle relationnel
-- [ ] 3.2 - Langage SQL
+- [x] 3.1 - SGBD - Modèle relationnel
+- [x] 3.2 - Langage SQL
 - [ ] 3.3 - TP requêtes SQL
 
 ## Architectures, systèmes d’exploitation et réseaux
