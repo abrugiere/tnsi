@@ -31,7 +31,7 @@
 ## Bases de données
 - [x] 3.1 - SGBD - Modèle relationnel
 - [x] 3.2 - Langage SQL
-- [ ] 3.3 - TP requêtes SQL
+- [x] 3.3 - TP requêtes SQL
 
 ## Architectures, systèmes d’exploitation et réseaux
 - [ ] 4.1 - Protocoles de routage
