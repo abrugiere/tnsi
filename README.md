@@ -31,7 +31,7 @@
 ## Bases de données
 - [x] 3.1 - SGBD - Modèle relationnel
 - [x] 3.2 - Langage SQL
-- [x] 3.3 - TP requêtes SQL
+- [ ] 3.3 - Utilisation de SQL dans Python avec Sqlite3
 
 ## Architectures, systèmes d’exploitation et réseaux
 - [ ] 4.1 - Protocoles de routage
